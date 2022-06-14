@@ -25,11 +25,11 @@ Step 2
  * Use WPILib classes to swerve in any direction and rotate
 
 Step 3
+ * Pigeon/gyro
+ * CommandScheduler, Subsystem to use periodic for gyro display etc.
+ * Odometry, track position
  * 'Zero' distance
- * Profiled PID for heading
 
 Step 4
- * Odometry, track position
-
-Step 5
  * Autonomous moves
+ * Commands
