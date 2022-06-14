@@ -3,28 +3,26 @@ Welcome to the Summer 2022 wiki!
 
 Rough plan..
 
-Step 0
+Step 1
  * Drive robot to get an idea about possible end result
  * Install WPILib
- * CompiledCode example
+ * CompiledCode and Person example
  * Maybe `bank` demo of classes
  * `Main` and blank `SwervyRobot`
-
-Step 1
  * Open loop control of rotation motor with Joystick
  * Read encoder in degrees
- * 'Zero' encoder reading
- * PID for heading
- * Profiled PID for heading
-
-Step 2
+ * P(ID) for heading
  * Open loop control of drive motor with joystick
  * Read encoder as distance in meters
- * 'Zero' distance
- * Feed forward and PID for speed
+ * Feed forward (and PID) for speed
+ * Drive with all modules pointed the same heading and at same speed
+
+Step 2
+ * Use WPILib classes to 'swerve' in any direction
 
 Step 3
- * Use WPILib classes to 'swerve' in any direction
+ * 'Zero' distance
+ * Profiled PID for heading
 
 Step 4
  * Odometry, track position
