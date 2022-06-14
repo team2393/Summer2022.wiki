@@ -18,7 +18,11 @@ Step 1
  * Drive with all modules pointed the same heading and at same speed
 
 Step 2
- * Use WPILib classes to 'swerve' in any direction
+ * Try Units.inchesPerMeters()
+ * Extract OperatorInterface
+ * Arrays demo
+ * Drivetrain to handle the 4 SwerveModules
+ * Use WPILib classes to swerve in any direction and rotate
 
 Step 3
  * 'Zero' distance
