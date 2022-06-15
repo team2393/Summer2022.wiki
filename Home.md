@@ -29,7 +29,10 @@ Step 3
  * CommandScheduler, Subsystem to use periodic for gyro display etc.
  * Odometry, track position
  * 'Zero' distance
-
-Step 4
  * Autonomous moves
  * Commands
+
+Step 4
+ * Limit max module motor speed
+ * Control motors via Voltage
+ * Tweak/check motor speed and angle control
