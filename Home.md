@@ -1,7 +1,7 @@
 Welcome to the Summer 2022 wiki!
 ================================
 
-Rough plan..
+Basic outline of the 4 days:
 
 Step 1
  * Drive robot to get an idea about possible end result
@@ -35,5 +35,4 @@ Step 3
 Step 4
  * Limit max module motor speed
  * Control motors via Voltage
- * Tweak/check motor speed and angle control
- * Look into Translation2d.rotateBy(robot_heading) to move relative to field, not robot
+ * Use Translation2d.rotateBy(robot_heading) to move relative to field, not robot
